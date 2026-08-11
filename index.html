@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Casas Goianita — Reunião Estratégica & Plano de Ação 11/08/2026 | Live Consultoria</title>
+  <meta name="description" content="Apresentação Executiva Interativa da Reunião de 11/08/2026 — Projeto de Listas de Presentes e E-commerce Goianita / Huapps. Live Consultoria." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    :root {
+      --live-deep: #06192a;
+      --live-glass: rgba(10, 36, 61, 0.82);
+      --live-glass-hover: rgba(15, 45, 75, 0.95);
+      --live-accent: #00e800;
+      --live-accent-dim: rgba(0, 232, 0, 0.12);
+      --live-accent-glow: rgba(0, 232, 0, 0.35);
+      --live-white: #ffffff;
+      --live-silver: #c8d6e0;
+      --live-muted: rgba(200, 214, 224, 0.65);
+      --live-danger: #ff4d4d;
+      --live-warning: #ffb703;
+      --live-info: #2196f3;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-active: rgba(0, 232, 0, 0.4);
+      --glass-blur: blur(24px) saturate(180%);
+      --ease-fluid: cubic-bezier(0.4, 0.0, 0.2, 1);
+      --radius: 16px;
+      --radius-sm: 8px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--live-deep);
+      background-image:
+        radial-gradient(ellipse 80% 60% at 20% 0%, rgba(0, 232, 0, 0.06) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 50% at 80% 100%, rgba(0, 80, 160, 0.12) 0%, transparent 60%);
+      color: var(--live-white);
+      min-height: 100vh;
+      line-height: 1.6;
+      padding-bottom: 4rem;
+    }
+
+    /* ── HEADER ─────────────────────────────────────────────────── */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(6, 25, 42, 0.92);
+      backdrop-filter: var(--glass-blur);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 0 2rem;
+    }
+
+    .header-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 1rem;
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .brand-title {
+      font-size: 1.1rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--live-white);
+    }
+
+    .brand-title span {
+      color: var(--live-accent);
+    }
+
+    .logo-divider {
+      width: 1px;
+      height: 24px;
+      background: var(--border-subtle);
+    }
+
+    .client-badge {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--live-accent);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      background: var(--live-accent-dim);
+      padding: 0.25rem 0.75rem;
+      border-radius: 20px;
+      border: 1px solid var(--border-active);
+    }
+
+    .header-meta {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .date-badge {
+      font-size: 0.8rem;
+      color: var(--live-muted);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    /* ── NAVIGATION PILLS ─────────────────────────────────────── */
+    .nav-pills-bar {
+      background: rgba(10, 36, 61, 0.6);
+      backdrop-filter: var(--glass-blur);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 0.75rem 2rem;
+      position: sticky;
+      top: 68px;
+      z-index: 90;
+    }
+
+    .nav-pills-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .nav-pills-inner::-webkit-scrollbar { display: none; }
+
+    .pill-link {
+      color: var(--live-silver);
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 500;
+      padding: 0.4rem 1rem;
+      border-radius: 30px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-subtle);
+      white-space: nowrap;
+      transition: all 0.25s var(--ease-fluid);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .pill-link:hover, .pill-link.active {
+      background: var(--live-accent-dim);
+      color: var(--live-accent);
+      border-color: var(--border-active);
+    }
+
+    /* ── MAIN CONTAINER ───────────────────────────────────────── */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2.5rem 2rem;
+    }
+
+    /* ── HERO SECTION ─────────────────────────────────────────── */
+    .hero {
+      background: linear-gradient(135deg, rgba(10, 36, 61, 0.9) 0%, rgba(6, 25, 42, 0.95) 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      padding: 3rem 2.5rem;
+      margin-bottom: 2.5rem;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 300px;
+      height: 300px;
+      background: radial-gradient(circle, var(--live-accent-glow) 0%, transparent 70%);
+      opacity: 0.3;
+      pointer-events: none;
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: var(--live-danger);
+      background: rgba(255, 77, 77, 0.12);
+      border: 1px solid rgba(255, 77, 77, 0.3);
+      padding: 0.35rem 0.9rem;
+      border-radius: 30px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+    }
+
+    .hero h1 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 1rem;
+      background: linear-gradient(180deg, #ffffff 0%, #c8d6e0 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-subtitle {
+      font-size: 1rem;
+      color: var(--live-silver);
+      max-width: 900px;
+      margin-bottom: 2rem;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.25rem;
+      margin-top: 2rem;
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 1.75rem;
+    }
+
+    .stat-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 1rem;
+    }
+
+    .stat-label {
+      font-size: 0.75rem;
+      color: var(--live-muted);
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .stat-value {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--live-white);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    /* ── SECTIONS & CARDS ─────────────────────────────────────── */
+    .section-title {
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      color: var(--live-white);
+      border-left: 4px solid var(--live-accent);
+      padding-left: 0.75rem;
+    }
+
+    .card {
+      background: var(--live-glass);
+      backdrop-filter: var(--glass-blur);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      margin-bottom: 2rem;
+      transition: all 0.3s var(--ease-fluid);
+    }
+
+    .card:hover {
+      border-color: rgba(255, 255, 255, 0.18);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+
+    /* ── PARTICIPANTS GRID ────────────────────────────────────── */
+    .participants-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1rem;
+    }
+
+    .participant-item {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      padding: 0.85rem 1.1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--live-accent-dim);
+      border: 1px solid var(--border-active);
+      color: var(--live-accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.85rem;
+    }
+
+    .p-info .p-name {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--live-white);
+    }
+
+    .p-info .p-role {
+      font-size: 0.75rem;
+      color: var(--live-muted);
+    }
+
+    /* ── TOPICS ACCORDION / TABS ───────────────────────────────── */
+    .topic-block {
+      margin-bottom: 1.5rem;
+      background: rgba(10, 36, 61, 0.7);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+    }
+
+    .topic-header {
+      padding: 1.25rem 1.5rem;
+      background: rgba(255, 255, 255, 0.02);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      user-select: none;
+      transition: background 0.2s ease;
+    }
+
+    .topic-header:hover {
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .topic-title-area {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .topic-num {
+      background: var(--live-accent);
+      color: var(--live-deep);
+      font-weight: 800;
+      font-size: 0.75rem;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .topic-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+    }
+
+    .topic-content {
+      padding: 1.5rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .topic-content p {
+      font-size: 0.9rem;
+      color: var(--live-silver);
+      margin-bottom: 1rem;
+    }
+
+    .topic-content ul {
+      list-style-type: none;
+      padding-left: 0;
+      margin-bottom: 1.25rem;
+    }
+
+    .topic-content li {
+      position: relative;
+      padding-left: 1.25rem;
+      margin-bottom: 0.5rem;
+      font-size: 0.88rem;
+      color: var(--live-silver);
+    }
+
+    .topic-content li::before {
+      content: '•';
+      color: var(--live-accent);
+      font-weight: bold;
+      position: absolute;
+      left: 0;
+      top: 0;
+    }
+
+    .decision-box {
+      background: rgba(0, 232, 0, 0.06);
+      border-left: 3px solid var(--live-accent);
+      padding: 0.85rem 1.1rem;
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      font-size: 0.88rem;
+      color: #e0ffe0;
+      margin-top: 1rem;
+    }
+
+    /* ── TABLES ───────────────────────────────────────────────── */
+    .table-wrapper {
+      overflow-x: auto;
+      margin-top: 1rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+      text-align: left;
+    }
+
+    th {
+      background: rgba(6, 25, 42, 0.9);
+      color: var(--live-white);
+      font-weight: 600;
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--border-subtle);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 0.85rem 1rem;
+      border-bottom: 1px solid var(--border-subtle);
+      color: var(--live-silver);
+      background: rgba(10, 36, 61, 0.4);
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    tr:hover td { background: rgba(255, 255, 255, 0.03); }
+
+    .badge-status {
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      border-radius: 12px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+
+    .badge-urgent { background: rgba(255, 77, 77, 0.2); color: #ff6b6b; border: 1px solid rgba(255, 77, 77, 0.4); }
+    .badge-medium { background: rgba(255, 183, 3, 0.2); color: #ffd166; border: 1px solid rgba(255, 183, 3, 0.4); }
+    .badge-ok { background: rgba(0, 232, 0, 0.2); color: #52b788; border: 1px solid rgba(0, 232, 0, 0.4); }
+
+    /* ── FOOTER ───────────────────────────────────────────────── */
+    footer {
+      max-width: 1200px;
+      margin: 3rem auto 0;
+      padding: 1.5rem 2rem;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.8rem;
+      color: var(--live-muted);
+    }
+
+    /* ── RESPONSIVE ───────────────────────────────────────────── */
+    @media (max-width: 768px) {
+      .header-inner { flex-direction: column; height: auto; padding: 1rem 0; }
+      .hero { padding: 2rem 1.5rem; }
+      .hero h1 { font-size: 1.6rem; }
+      .hero-stats { grid-template-columns: 1fr; }
+      footer { flex-direction: column; gap: 1rem; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-inner">
+      <div class="logo-area">
+        <div class="brand-title">LIVE <span>CONSULTORIA</span></div>
+        <div class="logo-divider"></div>
+        <div class="client-badge">Casas Goianita</div>
+      </div>
+      <div class="header-meta">
+        <div class="date-badge">
+          <i data-lucide="calendar" style="width: 16px; height: 16px;"></i>
+          Reunião de 11/08/2026 — 14:08h
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- NAVIGATION PILLS BAR -->
+  <div class="nav-pills-bar">
+    <div class="nav-pills-inner">
+      <a href="#summary" class="pill-link active"><i data-lucide="layout-dashboard" style="width: 14px;"></i> Visão Geral</a>
+      <a href="#participants" class="pill-link"><i data-lucide="users" style="width: 14px;"></i> Participantes</a>
+      <a href="#topics" class="pill-link"><i data-lucide="list-checks" style="width: 14px;"></i> Tópicos Discutidos</a>
+      <a href="#action-plan" class="pill-link"><i data-lucide="check-square" style="width: 14px;"></i> Plano de Ação (RACI)</a>
+      <a href="#questions" class="pill-link"><i data-lucide="help-circle" style="width: 14px;"></i> Pendências</a>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="summary">
+      <div class="hero-tag">
+        <i data-lucide="alert-triangle" style="width: 14px; height: 14px;"></i>
+        Plano de Ação Emergencial
+      </div>
+      <h1>Reunião Estratégica: Projeto de Listas de Presentes e E-Commerce Goianita</h1>
+      <p class="hero-subtitle">
+        Alinhamento urgente sobre a paralisação das entregas do aplicativo Huapps, desbloqueio da configuração do Google Tag Manager (GTM), exibição de SKU/Olist e estratégia de migração das listas da VTEX.
+      </p>
+
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="stat-label">Situação do Cliente</div>
+          <div class="stat-value" style="color: var(--live-danger);">
+            <i data-lucide="shield-alert" style="width: 20px;"></i> Risco de Contrato
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Principal Bloqueio</div>
+          <div class="stat-value" style="color: var(--live-warning);">
+            <i data-lucide="code" style="width: 20px;"></i> Falta do GTM
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Próximo Milestone</div>
+          <div class="stat-value" style="color: var(--live-accent);">
+            <i data-lucide="clock" style="width: 20px;"></i> 12/08 às 14:00h
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Facilitador Líder</div>
+          <div class="stat-value">
+            <i data-lucide="user-check" style="width: 20px;"></i> Luiz Portal
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARTICIPANTS SECTION -->
+    <section class="card" id="participants">
+      <h2 class="section-title">
+        <i data-lucide="users" style="color: var(--live-accent);"></i>
+        Participantes da Reunião
+      </h2>
+      <div class="participants-grid">
+        <div class="participant-item">
+          <div class="avatar">LP</div>
+          <div class="p-info">
+            <div class="p-name">Luiz Portal</div>
+            <div class="p-role">Facilitador / Consultor Líder</div>
+          </div>
+        </div>
+        <div class="participant-item">
+          <div class="avatar">CD</div>
+          <div class="p-info">
+            <div class="p-name">Cléber Donato</div>
+            <div class="p-role">Consultor de Processos</div>
+          </div>
+        </div>
+        <div class="participant-item">
+          <div class="avatar">JU</div>
+          <div class="p-info">
+            <div class="p-name">Júnior</div>
+            <div class="p-role">Gestor de Conta (ShopThemas/Huapps)</div>
+          </div>
+        </div>
+        <div class="participant-item">
+          <div class="avatar">LE</div>
+          <div class="p-info">
+            <div class="p-name">Leonan (Léo)</div>
+            <div class="p-role">Especialista Técnico (Huapps)</div>
+          </div>
+        </div>
+        <div class="participant-item">
+          <div class="avatar">ED</div>
+          <div class="p-info">
+            <div class="p-name">Eduardo</div>
+            <div class="p-role">Gestão e Implantação Olist</div>
+          </div>
+        </div>
+        <div class="participant-item">
+          <div class="avatar">VI</div>
+          <div class="p-info">
+            <div class="p-name">Vitor / Victor</div>
+            <div class="p-role">Desenvolvedor Front-end</div>
+          </div>
+        </div>
+        <div class="participant-item">
+          <div class="avatar">RI</div>
+          <div class="p-info">
+            <div class="p-name">Ricardo</div>
+            <div class="p-role">Atendimento de Projetos</div>
+          </div>
+        </div>
+        <div class="participant-item">
+          <div class="avatar" style="background: rgba(255, 183, 3, 0.2); color: #ffd166;">DE</div>
+          <div class="p-info">
+            <div class="p-name">Débora (Mencionada)</div>
+            <div class="p-role">Cliente / Casas Goianita</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOPICS DISCUSSED SECTION -->
+    <section class="card" id="topics">
+      <h2 class="section-title">
+        <i data-lucide="list" style="color: var(--live-accent);"></i>
+        Resumo dos Tópicos Discutidos
+      </h2>
+
+      <!-- Topic 1 -->
+      <div class="topic-block">
+        <div class="topic-header">
+          <div class="topic-title-area">
+            <div class="topic-num">1</div>
+            <div class="topic-title">Crise, Ultimato do Cliente e Aprovação de Layouts</div>
+          </div>
+          <i data-lucide="chevron-down" style="width: 18px; color: var(--live-muted);"></i>
+        </div>
+        <div class="topic-content">
+          <p>Luiz Portal abriu a reunião contextualizando a insatisfação extrema da Débora (Goianita), decorrente do atraso de 30 dias na entrega e da ausência de visualização do front-end da noiva e do convidado. O cliente ameaça rescindir/executar o contrato devido a impactos no faturamento e à recusa de novas listas.</p>
+          <ul>
+            <li><strong>Histórico de Layout:</strong> Ricardo e Júnior esclareceram que os protótipos do Figma navegável foram apresentados e aprovados entre março e abril de 2026.</li>
+            <li><strong>Desalinhamento:</strong> Cléber reforçou que o cliente busca validação operacional prática e não apenas links de protótipos.</li>
+          </ul>
+          <div class="decision-box">
+            <strong>Decisão:</strong> Enviar histórico de aprovação do Figma para respaldo institucional e focar 100% no destravamento do ambiente operacional em produção.
+          </div>
+        </div>
+      </div>
+
+      <!-- Topic 2 -->
+      <div class="topic-block">
+        <div class="topic-header">
+          <div class="topic-title-area">
+            <div class="topic-num">2</div>
+            <div class="topic-title">Bloqueio Técnico do GTM (Google Tag Manager)</div>
+          </div>
+          <i data-lucide="chevron-down" style="width: 18px; color: var(--live-muted);"></i>
+        </div>
+        <div class="topic-content">
+          <p>A causa raiz da impossibilidade de testar a experiência da noiva no e-commerce é a falta da tag do GTM configurada no ambiente da cliente. O aplicativo Huapps depende dessa injeção de script para renderizar no site.</p>
+          <ul>
+            <li><strong>Falha de Processo:</strong> A configuração técnica havia sido delegada à cliente (Débora/Eduardo), que não possuem o domínio técnico de Tags.</li>
+            <li><strong>Acesso Sensível:</strong> A conta do GTM está vinculada ao e-mail pessoal da Débora, acessível apenas de sua residência.</li>
+          </ul>
+          <div class="decision-box">
+            <strong>Decisão:</strong> Realizar uma <strong>sessão remota guiada no dia 12/08/2026 às 14:00h</strong>. O time da Huapps (Júnior, Leonan, Vitor) acessará o computador de Débora com compartilhamento de tela para realizar a instalação.
+          </div>
+        </div>
+      </div>
+
+      <!-- Topic 3 -->
+      <div class="topic-block">
+        <div class="topic-header">
+          <div class="topic-title-area">
+            <div class="topic-num">3</div>
+            <div class="topic-title">Ajustes de Usabilidade no App Huapps (Código SKU/Olist)</div>
+          </div>
+          <i data-lucide="chevron-down" style="width: 18px; color: var(--live-muted);"></i>
+        </div>
+        <div class="topic-content">
+          <p>Luiz e Cléber observaram que, durante o cadastro manual de itens no painel, a busca não exibia o código identificador (SKU) do Olist, inviabilizando a seleção correta diante de dezenas de variações de um mesmo item (ex: xícaras brancas).</p>
+          <ul>
+            <li><strong>Compromisso do Dev:</strong> Vitor (Speaker 5) garantiu implementar o campo SKU na interface de seleção imediatamente.</li>
+            <li><strong>Vídeo Tutorial:</strong> Gravação de tutorial em ambiente local para demonstrar a navegação à cliente.</li>
+          </ul>
+          <div class="decision-box">
+            <strong>Decisão:</strong> Atualizar a exibição do SKU no painel no próprio dia 11/08 e enviar vídeo explicativo dia 12/08.
+          </div>
+        </div>
+      </div>
+
+      <!-- Topic 4 -->
+      <div class="topic-block">
+        <div class="topic-header">
+          <div class="topic-title-area">
+            <div class="topic-num">4</div>
+            <div class="topic-title">Estratégia de Migração de Listas Ativas (VTEX para Olist)</div>
+          </div>
+          <i data-lucide="chevron-down" style="width: 18px; color: var(--live-muted);"></i>
+        </div>
+        <div class="topic-content">
+          <p>As listas ativas na VTEX precisam ser migradas sem gerar prejuízo às noivas ou bi-tributação. O contrato com a VTEX está encerrado há 2 meses.</p>
+          <ul>
+            <li><strong>Descarte de Lixo Fiscal:</strong> Pedidos faturados no passado na VTEX NÃO serão migrados.</li>
+            <li><strong>Consolidação de Saldo:</strong> Apenas os <strong>itens NÃO vendidos</strong> de cada lista serão consolidados e recriados como novas listas no Olist.</li>
+          </ul>
+          <div class="decision-box">
+            <strong>Decisão:</strong> Eduardo atualizará a planilha de-para (VTEX x Olist) contendo apenas o saldo de produtos pendentes por noivo para importação pós-GTM.
+          </div>
+        </div>
+      </div>
+
+      <!-- Topic 5 -->
+      <div class="topic-block">
+        <div class="topic-header">
+          <div class="topic-title-area">
+            <div class="topic-num">5</div>
+            <div class="topic-title">Meio de Pagamento (Venture Pay) e Governança</div>
+          </div>
+          <i data-lucide="chevron-down" style="width: 18px; color: var(--live-muted);"></i>
+        </div>
+        <div class="topic-content">
+          <p>O aplicativo Huapps opera com o meio de pagamento desacoplado Venture Pay por padrão nativo.</p>
+          <ul>
+            <li><strong>Taxas:</strong> As taxas contratadas são inferiores ao padrão atual do cliente e podem ser negociadas diretamente com a credenciadora.</li>
+            <li><strong>Comunicação:</strong> Estabelecimento de updates diários pós-GTM conduzidos por Vitor com supervisão de Júnior.</li>
+          </ul>
+          <div class="decision-box">
+            <strong>Decisão:</strong> Manter Venture Pay na lista e iniciar rotina de relatórios diários de progresso a partir de 12/08.
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ACTION PLAN / RACI SECTION -->
+    <section class="card" id="action-plan">
+      <h2 class="section-title">
+        <i data-lucide="check-square" style="color: var(--live-accent);"></i>
+        Plano de Ação & Matriz de Responsabilidades (RACI)
+      </h2>
+      <p style="font-size: 0.88rem; color: var(--live-silver); margin-bottom: 1rem;">
+        Deliberações urgentes com prazos e responsáveis acordados para execução imediata.
+      </p>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Item / Ação</th>
+              <th>Descrição da Tarefa</th>
+              <th>Responsável (R)</th>
+              <th>Prazo / Data</th>
+              <th>Status / Prioridade</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Exibição de SKU</strong></td>
+              <td>Adicionar o código SKU/Olist na tela de seleção de produtos do aplicativo</td>
+              <td>Vitor / Victor</td>
+              <td>11/08/2026</td>
+              <td><span class="badge-status badge-urgent">Crítico (Hoje)</span></td>
+            </tr>
+            <tr>
+              <td><strong>Evidências de Aprovação</strong></td>
+              <td>Reenviar histórico de datas, reunião e links do Figma aprovados em março/abril</td>
+              <td>Ricardo</td>
+              <td>11/08/2026</td>
+              <td><span class="badge-status badge-ok">Concluído</span></td>
+            </tr>
+            <tr>
+              <td><strong>Sessão remota GTM</strong></td>
+              <td>Acessar remotamente o computador da Débora e configurar a tag do GTM/UGTM</td>
+              <td>Júnior / Leonan / Vitor</td>
+              <td>12/08 às 14:00h</td>
+              <td><span class="badge-status badge-urgent">Agendado</span></td>
+            </tr>
+            <tr>
+              <td><strong>Vídeo Tutorial</strong></td>
+              <td>Gravar e compartilhar vídeo demonstrativo do fluxo de criação de lista no app</td>
+              <td>Vitor / Matheus</td>
+              <td>12/08/2026</td>
+              <td><span class="badge-status badge-medium">Em Produção</span></td>
+            </tr>
+            <tr>
+              <td><strong>Planilha de Migração</strong></td>
+              <td>Compilar saldos de produtos NÃO vendidos por noivo (de-para VTEX x Olist)</td>
+              <td>Eduardo / Karine</td>
+              <td>12/08/2026</td>
+              <td><span class="badge-status badge-medium">Em Andamento</span></td>
+            </tr>
+            <tr>
+              <td><strong>Testes Integrados</strong></td>
+              <td>Simular criação de lista, noiva, convidado e checkout pós-configuração do GTM</td>
+              <td>Cléber / Eduardo / Débora</td>
+              <td>12 a 13/08/2026</td>
+              <td><span class="badge-status badge-medium">Pendente GTM</span></td>
+            </tr>
+            <tr>
+              <td><strong>Updates Diários</strong></td>
+              <td>Enviar relatórios diários de progresso para a cliente via grupo de WhatsApp</td>
+              <td>Vitor (ShopThemas)</td>
+              <td>Diário (a partir de 12/08)</td>
+              <td><span class="badge-status badge-ok">Ativo</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- OPEN QUESTIONS SECTION -->
+    <section class="card" id="questions">
+      <h2 class="section-title">
+        <i data-lucide="help-circle" style="color: var(--live-warning);"></i>
+        Pendências & Perguntas em Aberto
+      </h2>
+      <ul style="list-style: none; padding-left: 0;">
+        <li style="margin-bottom: 0.85rem; background: rgba(255,255,255,0.02); padding: 0.85rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+          <strong style="color: var(--live-warning);">1. Estabilidade do Minicart:</strong> Verificar se a prévia enviada apresenta alguma falha no carrinho flutuante durante a navegação mobile.
+        </li>
+        <li style="margin-bottom: 0.85rem; background: rgba(255,255,255,0.02); padding: 0.85rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+          <strong style="color: var(--live-warning);">2. Apontamento de Domínio:</strong> Validar se a Débora possui no momento da call as chaves de acesso ao DNS do domínio principal da Goianita para a publicação final.
+        </li>
+        <li style="margin-bottom: 0.85rem; background: rgba(255,255,255,0.02); padding: 0.85rem 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+          <strong style="color: var(--live-warning);">3. Condições Comerciais Venture Pay:</strong> Apresentar à diretoria da Goianita a comparação formal entre as taxas da Venture Pay e a credenciadora física atual.
+        </li>
+      </ul>
+    </section>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div>
+      © 2026 <strong>Live Consultoria</strong> — Todos os direitos reservados.
+    </div>
+    <div>
+      Documento gerado pela Agente Secretária <strong>Atlas (Analyst)</strong> | Versão 1.0
+    </div>
+  </footer>
+
+  <script>
+    // Initialize Lucide icons
+    lucide.createIcons();
+
+    // Toggle Accordion for Topics
+    document.querySelectorAll('.topic-header').forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        const icon = header.querySelector('[data-lucide="chevron-down"]');
+        if (content.style.display === 'none' || !content.style.display) {
+          content.style.display = 'block';
+          if(icon) icon.style.transform = 'rotate(180deg)';
+        } else {
+          content.style.display = 'none';
+          if(icon) icon.style.transform = 'rotate(0deg)';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
